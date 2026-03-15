@@ -20,5 +20,5 @@ AI, automation, and cloud infrastructure.
 
 ### 🎯 Interests
 
-⚾ Baseball · 🛹 Skateboarding · 🎮 Gaming · 💪 Health & Fitness · 📸 Photography
+⚾ Baseball · 🛹 Skateboarding · 🎮 Gaming · 💪 Health & Fitness · 📸 Photography</br>
 🎨 Art · 🎵 Hip Hop · 🃏 MTG · ⚡ Pokemon · 👟 Shoes · 🧵 Fashion · and more...
